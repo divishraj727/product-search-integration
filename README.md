@@ -228,7 +228,7 @@ eBay uses numeric condition IDs internally. I maintain a `CONDITION_MAP` dict in
 
 ---
 
-## Bonus Features Implemented
+## Other Features Implemented
 
 - **Search debounce** (500 ms) to avoid unnecessary API calls
 - **Filter by condition and price range**
